@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded market data
+data/*
+!data/README.md
+
+# Model artifacts
+models/
+*.pkl
+*.joblib
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
